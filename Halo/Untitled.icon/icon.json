@@ -1,0 +1,65 @@
+{
+  "fill" : {
+    "solid" : "display-p3:0.10588,0.09440,0.50000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "fill" : {
+            "solid" : "extended-gray:1.00000,1.00000"
+          },
+          "image-name" : "pointer.arrow.ipad.png",
+          "name" : "pointer.arrow.ipad",
+          "position" : {
+            "scale" : 0.8,
+            "translation-in-points" : [
+              305.63749999999993,
+              205.25
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill" : {
+            "solid" : "extended-gray:0.75000,1.00000"
+          },
+          "image-name" : "inset.filled.leftthird.rectangle.png",
+          "name" : "inset.filled.leftthird.rectangle",
+          "position" : {
+            "scale" : 0.87,
+            "translation-in-points" : [
+              0,
+              -50.75
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
